@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Primary SEO Meta Tags -->
+  <title>Harini Sri S | Software Engineer & Full-Stack Developer Portfolio</title>
+  <meta name="title" content="Harini Sri S | Software Engineer & Full-Stack Developer Portfolio">
+  <meta name="description" content="Official portfolio of Harini Sri S. B.Tech Information Technology student (CGPA 8.0), Team Leader for Emergency Resource Locator, skilled in Java, React, Node.js, Spring Boot, SQL, and Kabaddi Champion.">
+  <meta name="keywords" content="Harini Sri S, Harini Sri, Software Engineer, Full Stack Developer, React Developer, Java Developer, Node.js, Spring Boot, Portfolio, Nandha Engineering College, Anna University, Emergency Resource Locator">
+  <meta name="author" content="Harini Sri S">
+  <meta name="theme-color" content="#080c16">
+
+  <!-- Open Graph / Facebook / LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://harinisri.dev/">
+  <meta property="og:title" content="Harini Sri S | Software Engineer & Full-Stack Developer">
+  <meta property="og:description" content="Explore projects, technical skills (Java, React, Node.js, Spring Boot), academic journey (CGPA 8.0), and leadership achievements of Harini Sri S.">
+  <meta property="og:image" content="assets/avatar.jpg">
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:title" content="Harini Sri S | Software Engineer & Full-Stack Developer">
+  <meta property="twitter:description" content="Explore projects, technical skills (Java, React, Node.js, Spring Boot), academic journey (CGPA 8.0), and leadership achievements of Harini Sri S.">
+  <meta property="twitter:image" content="assets/avatar.jpg">
+
+  <!-- Google Fonts Preconnect & Stylesheet -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome 6 CDN for modern icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       Recruiter Quick Bar (Sticky at Top)
+       ========================================================================== -->
+  <aside class="recruiter-bar" aria-label="Recruiter Quick Contact Bar">
+    <div class="container">
+      <div class="recruiter-bar-inner">
+        <div class="recruiter-status">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span><strong>Open for Roles:</strong> Software Engineer, Full-Stack & IT Internships (2024–2028 Batch)</span>
+        </div>
+        <div class="recruiter-actions">
+          <button class="quick-action-btn" data-open-modal="resumeModal" id="quickResumeBtn">
+            <i class="fa-solid fa-file-pdf"></i> View Resume
+          </button>
+          <button class="quick-action-btn" data-copy="senthilharini89@gmail.com" data-copy-label="senthilharini89@gmail.com" id="quickEmailBtn">
+            <i class="fa-solid fa-copy"></i> Copy Email
+          </button>
+          <button class="quick-action-btn" data-copy="6374798643" data-copy-label="+91 6374798643" id="quickPhoneBtn">
+            <i class="fa-solid fa-phone"></i> +91 6374798643
+          </button>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- ==========================================================================
+       Floating Glassmorphism Header
+       ========================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container">
+      <nav class="nav-container" aria-label="Main Navigation">
+        <a href="#hero" class="logo" id="brandLogo">
+          <span class="logo-badge">&lt;/&gt;</span>
+          <span>Harini<span class="gradient-text">.dev</span></span>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about" class="nav-link" id="navAbout">About</a></li>
+          <li><a href="#skills" class="nav-link" id="navSkills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" id="navProjects">Projects</a></li>
+          <li><a href="#education" class="nav-link" id="navEducation">Education</a></li>
+          <li><a href="#achievements" class="nav-link" id="navAchievements">Achievements</a></li>
+          <li><a href="#contact" class="nav-link" id="navContact">Contact</a></li>
+        </ul>
+
+        <div class="nav-cta-group">
+          <a href="assets/Harini_Sri_Resume.pdf" download="Harini_Sri_S_Resume.pdf" class="btn btn-primary btn-sm" id="navDownloadBtn">
+            <i class="fa-solid fa-download"></i> Resume
+          </a>
+          <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         Hero Section with Constellation Canvas
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content">
+            <div class="hero-badge-pill">
+              <i class="fa-solid fa-sparkles" style="color: #38bdf8;"></i>
+              <span>B.Tech Information Technology • 3rd Year</span>
+            </div>
+
+            <h1 class="hero-title">
+              Hi, I'm <span class="gradient-text">Harini Sri S</span>
+            </h1>
+
+            <div class="hero-typewriter-wrap">
+              <span class="typewriter-text" id="typewriterText">Full-Stack Developer</span>
+            </div>
+
+            <p class="hero-bio">
+              Driven Information Technology undergraduate at <strong>Nandha Engineering College (CGPA 8.0)</strong>. 
+              Passionate about architecting responsive web applications with <strong>React</strong> &amp; <strong>Node.js</strong>, 
+              building solid backend logic with <strong>Java &amp; Spring Boot</strong>, and solving real-world challenges through 
+              collaborative leadership and athletic discipline.
+            </p>
+
+            <div class="hero-btn-group">
+              <a href="#projects" class="btn btn-primary" id="heroExploreBtn">
+                <i class="fa-solid fa-diagram-project"></i> Explore Projects
+              </a>
+              <button class="btn btn-secondary" data-open-modal="resumeModal" id="heroResumeModalBtn">
+                <i class="fa-solid fa-file-pdf" style="color: #ef4444;"></i> View Resume PDF
+              </button>
+              <a href="#contact" class="btn btn-cyan" id="heroContactBtn">
+                <i class="fa-solid fa-envelope"></i> Let's Connect
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <a href="mailto:senthilharini89@gmail.com" class="social-icon-btn" title="Send Email" id="heroSocialEmail">
+                <i class="fa-solid fa-envelope"></i>
+              </a>
+              <a href="tel:6374798643" class="social-icon-btn" title="Call Harini" id="heroSocialPhone">
+                <i class="fa-solid fa-phone"></i>
+              </a>
+              <a href="https://github.com/Harini_Sri_S" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub Profile: Harini_Sri_S" id="heroSocialGithub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/in/Harini_Sri_S" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn Profile: Harini_Sri_S" id="heroSocialLinkedin">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Visual: 3D Avatar & Floating Glass Badges -->
+          <div class="hero-visual">
+            <div class="avatar-card-wrapper">
+              <div class="avatar-glow-halo" aria-hidden="true"></div>
+              
+              <div class="avatar-frame">
+                <img src="assets/avatar.jpg" alt="Harini Sri S - Software Engineer" class="avatar-img">
+              </div>
+
+              <!-- Floating Badges -->
+              <div class="floating-glass-badge badge-top-right">
+                <div class="badge-icon cgpa">
+                  <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <div>
+                  <div class="badge-text-top">Academic Score</div>
+                  <div class="badge-text-main">8.0 CGPA</div>
+                </div>
+              </div>
+
+              <div class="floating-glass-badge badge-bottom-left">
+                <div class="badge-icon trophy">
+                  <i class="fa-solid fa-trophy"></i>
+                </div>
+                <div>
+                  <div class="badge-text-top">Athletic Winner</div>
+                  <div class="badge-text-main">Kabaddi Champion</div>
+                </div>
+              </div>
+
+              <div class="floating-glass-badge badge-bottom-right">
+                <div class="badge-icon code">
+                  <i class="fa-solid fa-code"></i>
+                </div>
+                <div>
+                  <div class="badge-text-top">Core Stack</div>
+                  <div class="badge-text-main">React • Java • Node</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Metrics & Highlights Counter Bar
+         ========================================================================== -->
+    <section class="metrics-section" aria-label="Key Highlights">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card">
+            <div class="metric-number gradient-text" data-target="8.0" data-decimal="true">0.0</div>
+            <div class="metric-label">B.Tech IT CGPA (Anna Univ)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number gradient-text-cyan" data-target="1" data-suffix="+">0</div>
+            <div class="metric-label">Team Lead Full-Stack Projects</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number gradient-text" data-target="6" data-suffix="+">0</div>
+            <div class="metric-label">Languages &amp; Core Frameworks</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-number gradient-text-cyan" data-target="4" data-suffix=" Cups">0</div>
+            <div class="metric-label">Kabaddi Tournament Championships</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         About & Core Pillars
+         ========================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-title-wrap">
+          <div class="section-pill">
+            <i class="fa-solid fa-user-astronaut"></i> Professional Profile
+          </div>
+          <h2 class="section-title">About <span class="gradient-text">Harini Sri S</span></h2>
+          <p class="section-desc">
+            Bridging technical precision, engineering fundamentals, and high-energy leadership to build software that solves critical problems.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative">
+            <div>
+              <h3 class="about-lead">
+                An ambitious 3rd-year IT engineer focused on building responsive, user-centric software and robust backends.
+              </h3>
+              <p class="about-desc">
+                Currently pursuing my <strong>B.Tech in Information Technology</strong> at Nandha Engineering College (Affiliated to Anna University), 
+                I maintain an <strong>8.0 CGPA</strong> while actively developing real-world solutions. As <strong>Team Leader</strong> for the 
+                <em>Emergency Resource Locator</em> system, I guided my team through system architecture, frontend-backend integration, and spatial emergency routing.
+              </p>
+            </div>
+
+            <ul class="about-highlight-list">
+              <li class="about-highlight-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div><strong>Proven Leadership:</strong> Led cross-functional student engineering teams from concept to implementation.</div>
+              </li>
+              <li class="about-highlight-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div><strong>Full-Stack Versatility:</strong> Proficient in both modern frontend (React) and backend ecosystems (Java, Node.js, Spring Boot, SQL).</div>
+              </li>
+              <li class="about-highlight-item">
+                <i class="fa-solid fa-circle-check"></i>
+                <div><strong>Athletic Tenacity:</strong> Kabaddi player with 3-4 tournament victories, instilling rapid decision-making, mental toughness, and teamwork under pressure.</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 4 Core Pillars -->
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <div class="pillar-icon lead">
+                <i class="fa-solid fa-people-roof"></i>
+              </div>
+              <h4 class="pillar-title">Team Leadership</h4>
+              <p class="pillar-desc">
+                Proven ability to coordinate teammates, articulate technical roadmaps, and deliver full-stack milestones on schedule.
+              </p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon code">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <h4 class="pillar-title">Full-Stack Development</h4>
+              <p class="pillar-desc">
+                Crafting responsive, accessible UIs in React and integrating with secure RESTful APIs built on Node.js and Spring Boot.
+              </p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon solve">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+              <h4 class="pillar-title">Problem Solving &amp; DSA</h4>
+              <p class="pillar-desc">
+                Strong analytical foundation in Java, Python, C, Data Structures, Algorithms, and Relational Database Management Systems.
+              </p>
+            </div>
+
+            <div class="pillar-card">
+              <div class="pillar-icon sport">
+                <i class="fa-solid fa-medal"></i>
+              </div>
+              <h4 class="pillar-title">Sportsmanship &amp; Grit</h4>
+              <p class="pillar-desc">
+                Competitive Kabaddi champion who thrives in fast-paced collaborative environments requiring agility, strategy, and resilience.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Technical Skills Matrix
+         ========================================================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-title-wrap">
+          <div class="section-pill">
+            <i class="fa-solid fa-microchip"></i> Technical Capabilities
+          </div>
+          <h2 class="section-title">Skills &amp; <span class="gradient-text">Competencies</span></h2>
+          <p class="section-desc">
+            A comprehensive overview of programming languages, modern frameworks, database management systems, and developer toolkits.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="skills-filter-tabs">
+          <button class="skill-tab-btn active" data-filter="all">All Skills</button>
+          <button class="skill-tab-btn" data-filter="lang">Programming Languages</button>
+          <button class="skill-tab-btn" data-filter="framework">Frameworks &amp; Backend</button>
+          <button class="skill-tab-btn" data-filter="db">Databases &amp; Tools</button>
+          <button class="skill-tab-btn" data-filter="soft">Soft Skills &amp; Leadership</button>
+        </div>
+
+        <!-- Skills Cards Grid -->
+        <div class="skills-grid" id="skillsGrid">
+          
+          <!-- Java -->
+          <div class="skill-card" data-category="lang">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #f89820;">
+                <i class="fa-brands fa-java"></i>
+              </div>
+              <div>
+                <div class="skill-name">Java</div>
+                <div class="skill-category-tag">Core Language / OOP</div>
+              </div>
+            </div>
+            <p class="skill-desc">Object-oriented design, Collections framework, Exception handling, Multi-threading, and backend algorithmic logic.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 88%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- React -->
+          <div class="skill-card" data-category="framework">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #61dafb;">
+                <i class="fa-brands fa-react"></i>
+              </div>
+              <div>
+                <div class="skill-name">React.js</div>
+                <div class="skill-category-tag">Frontend Library</div>
+              </div>
+            </div>
+            <p class="skill-desc">Component-driven architecture, Hooks (useState, useEffect), state management, responsive UI, and API integration.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Node.js -->
+          <div class="skill-card" data-category="framework">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #68a063;">
+                <i class="fa-brands fa-node-js"></i>
+              </div>
+              <div>
+                <div class="skill-name">Node.js &amp; Express</div>
+                <div class="skill-category-tag">Backend Runtime</div>
+              </div>
+            </div>
+            <p class="skill-desc">RESTful API development, asynchronous I/O, middleware management, routing, and database connectivity.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>82%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 82%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Spring Boot -->
+          <div class="skill-card" data-category="framework">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #6db33f;">
+                <i class="fa-solid fa-leaf"></i>
+              </div>
+              <div>
+                <div class="skill-name">Spring Boot</div>
+                <div class="skill-category-tag">Java Enterprise Framework</div>
+              </div>
+            </div>
+            <p class="skill-desc">Enterprise microservices architecture, REST controllers, dependency injection, and JPA/Hibernate basics.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>75%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Python -->
+          <div class="skill-card" data-category="lang">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #3776ab;">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <div>
+                <div class="skill-name">Python</div>
+                <div class="skill-category-tag">Scripting &amp; Analytics</div>
+              </div>
+            </div>
+            <p class="skill-desc">Data analysis fundamentals, algorithms, automation scripting, and exploration into Artificial Intelligence.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SQL & DBMS -->
+          <div class="skill-card" data-category="db">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #00758f;">
+                <i class="fa-solid fa-database"></i>
+              </div>
+              <div>
+                <div class="skill-name">SQL &amp; DBMS</div>
+                <div class="skill-category-tag">Relational Database</div>
+              </div>
+            </div>
+            <p class="skill-desc">Database schema design, normalization, complex relational queries, joins, indexes, and data integrity constraints.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>85%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- C Language -->
+          <div class="skill-card" data-category="lang">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #a8b9cc;">
+                <i class="fa-solid fa-c"></i>
+              </div>
+              <div>
+                <div class="skill-name">C Programming</div>
+                <div class="skill-category-tag">Procedural / Systems</div>
+              </div>
+            </div>
+            <p class="skill-desc">Pointers, memory management, algorithmic problem solving, structured data types, and core CS fundamentals.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>80%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- GitHub & Git -->
+          <div class="skill-card" data-category="db">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #ffffff;">
+                <i class="fa-brands fa-github"></i>
+              </div>
+              <div>
+                <div class="skill-name">GitHub &amp; Version Control</div>
+                <div class="skill-category-tag">Developer Tools</div>
+              </div>
+            </div>
+            <p class="skill-desc">Git branching workflows, pull requests, repository management, collaborative code reviews, and version tracking.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>88%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 88%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills & Leadership -->
+          <div class="skill-card" data-category="soft">
+            <div class="skill-card-top">
+              <div class="skill-card-icon" style="color: #10b981;">
+                <i class="fa-solid fa-users-gear"></i>
+              </div>
+              <div>
+                <div class="skill-name">Team Leadership &amp; Soft Skills</div>
+                <div class="skill-category-tag">Professional Strengths</div>
+              </div>
+            </div>
+            <p class="skill-desc">Quick learner, adaptable to new technologies, proactive communicator, positive attitude, and effective problem solver.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-header">
+                <span>Proficiency</span>
+                <span>95%</span>
+              </div>
+              <div class="skill-progress-bar">
+                <div class="skill-progress-fill" style="width: 95%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Areas of Interest & Research Tags -->
+        <div class="interests-box">
+          <h3 class="interests-title">Core Areas of Interest &amp; Specialization</h3>
+          <div class="tags-cloud">
+            <span class="tech-tag"><i class="fa-solid fa-robot"></i> Artificial Intelligence</span>
+            <span class="tech-tag"><i class="fa-solid fa-chart-line"></i> Data Analytics</span>
+            <span class="tech-tag"><i class="fa-brands fa-java"></i> Java Enterprise Programming</span>
+            <span class="tech-tag"><i class="fa-solid fa-network-wired"></i> Computer Networking</span>
+            <span class="tech-tag"><i class="fa-solid fa-laptop-code"></i> Software Development Lifecycle</span>
+            <span class="tech-tag"><i class="fa-solid fa-globe"></i> English &amp; Tamil (Bilingual)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Featured Projects Showcase
+         ========================================================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-title-wrap">
+          <div class="section-pill">
+            <i class="fa-solid fa-laptop-code"></i> Featured Work
+          </div>
+          <h2 class="section-title">Projects &amp; <span class="gradient-text">Engineering</span></h2>
+          <p class="section-desc">
+            Production-ready web systems solving real-life challenges with high reliability, responsive design, and intuitive UX.
+          </p>
+        </div>
+
+        <div class="projects-container">
+          
+          <!-- Spotlight Project: Emergency Resource Locator -->
+          <div class="featured-project-card">
+            <div class="featured-project-inner">
+              <div class="featured-project-media" data-open-modal="emergencyModal" title="Click to launch interactive preview">
+                <img src="assets/emergency-locator.jpg" alt="Emergency Resource Locator Project Interface" class="featured-project-img">
+                <div class="project-media-overlay">
+                  <div class="media-badge-group">
+                    <span class="project-badge team-lead"><i class="fa-solid fa-crown"></i> Team Leader</span>
+                    <span class="project-badge"><i class="fa-solid fa-play"></i> Click for Live Demo</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="featured-project-content">
+                <div>
+                  <div class="project-category">Full-Stack Web Application • Healthcare &amp; Emergency Tech</div>
+                  <h3 class="featured-project-title">Emergency Resource Locator</h3>
+                  <p class="featured-project-desc">
+                    A software-based emergency locator platform engineered to help citizens and first responders rapidly find nearby essential emergency facilities during critical life-threatening situations.
+                  </p>
+
+                  <ul class="project-features-list">
+                    <li>
+                      <i class="fa-solid fa-location-crosshairs"></i>
+                      <span><strong>Location-Based Services:</strong> Integrates real-time geolocation to pinpoint closest hospitals, ambulances, fire stations, police stations, and blood banks.</span>
+                    </li>
+                    <li>
+                      <i class="fa-solid fa-bolt"></i>
+                      <span><strong>Sub-Second Emergency UX:</strong> Streamlined, high-contrast interface designed to reduce the critical time required to find emergency help.</span>
+                    </li>
+                    <li>
+                      <i class="fa-solid fa-users-gear"></i>
+                      <span><strong>Leadership:</strong> Led the team through requirements definition, component modularization, and API integration.</span>
+                    </li>
+                  </ul>
+                </div>
+
+                <div>
+                  <div class="project-tech-stack">
+                    <span class="stack-pill">React</span>
+                    <span class="stack-pill">Node.js</span>
+                    <span class="stack-pill">Express</span>
+                    <span class="stack-pill">Geolocation API</span>
+                    <span class="stack-pill">RESTful APIs</span>
+                    <span class="stack-pill">CSS3 Glassmorphism</span>
+                  </div>
+
+                  <div class="project-actions-row">
+                    <button class="btn btn-primary btn-sm" data-open-modal="emergencyModal" id="demoModalTriggerBtn">
+                      <i class="fa-solid fa-play"></i> Test Interactive Simulator
+                    </button>
+                    <a href="https://github.com/Harini_Sri_S" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" id="projectGithubBtn">
+                      <i class="fa-brands fa-github"></i> Source Code
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Secondary Engineering Projects Grid -->
+          <div class="secondary-projects-grid">
+            
+            <!-- Java Project -->
+            <div class="project-card">
+              <div>
+                <div class="project-card-top">
+                  <div class="project-icon-box">
+                    <i class="fa-brands fa-java"></i>
+                  </div>
+                  <span class="project-badge">Java Enterprise</span>
+                </div>
+                <h4 class="project-card-title">Enterprise Java &amp; Data Structures System</h4>
+                <p class="project-card-desc">
+                  Modular Java backend application implementing core Object-Oriented Principles, multi-threaded task management, custom collections, and efficient algorithmic data routing.
+                </p>
+                <div class="project-tech-stack" style="margin-bottom: 20px;">
+                  <span class="stack-pill">Java</span>
+                  <span class="stack-pill">Data Structures</span>
+                  <span class="stack-pill">SQL</span>
+                  <span class="stack-pill">Spring Boot</span>
+                </div>
+              </div>
+              <a href="https://github.com/Harini_Sri_S" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="align-self: flex-start;">
+                <i class="fa-brands fa-github"></i> View on GitHub
+              </a>
+            </div>
+
+            <!-- Python & AI Project -->
+            <div class="project-card">
+              <div>
+                <div class="project-card-top">
+                  <div class="project-icon-box" style="background: rgba(6, 182, 212, 0.15); color: var(--secondary-light);">
+                    <i class="fa-brands fa-python"></i>
+                  </div>
+                  <span class="project-badge">Analytics &amp; AI</span>
+                </div>
+                <h4 class="project-card-title">Smart Data Analytics &amp; Pattern Detection</h4>
+                <p class="project-card-desc">
+                  Python-based data pipeline designed to parse, clean, and visualize complex datasets to derive actionable predictive insights and trend classification models.
+                </p>
+                <div class="project-tech-stack" style="margin-bottom: 20px;">
+                  <span class="stack-pill">Python</span>
+                  <span class="stack-pill">Data Analytics</span>
+                  <span class="stack-pill">Pandas</span>
+                  <span class="stack-pill">Algorithms</span>
+                </div>
+              </div>
+              <a href="https://github.com/Harini_Sri_S" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="align-self: flex-start;">
+                <i class="fa-brands fa-github"></i> View on GitHub
+              </a>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Education & Academic Journey
+         ========================================================================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-title-wrap">
+          <div class="section-pill">
+            <i class="fa-solid fa-graduation-cap"></i> Academic Foundation
+          </div>
+          <h2 class="section-title">Education &amp; <span class="gradient-text">Milestones</span></h2>
+          <p class="section-desc">
+            Rigorous undergraduate coursework in Information Technology affiliated to Anna University.
+          </p>
+        </div>
+
+        <div class="timeline-wrap">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-card">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="timeline-degree">Bachelor of Technology (B.Tech) – Information Technology</h3>
+                  <div class="timeline-institution">Nandha Engineering College | Affiliated to Anna University</div>
+                </div>
+                <span class="timeline-badge">CGPA : 8.0 / 10.0</span>
+              </div>
+
+              <div class="timeline-duration">
+                <i class="fa-regular fa-calendar"></i> Sep 2024 – May 2028 (Currently in 3rd Year)
+              </div>
+
+              <p class="timeline-details">
+                Pursuing comprehensive technical studies covering software design, algorithmic complexity, database architecture, and computer networking. Actively contributing to campus tech symposiums, collaborative engineering challenges, and technical presentations.
+              </p>
+
+              <div class="coursework-chips">
+                <span class="course-chip">Data Structures &amp; Algorithms</span>
+                <span class="course-chip">Database Management Systems (DBMS)</span>
+                <span class="course-chip">Object-Oriented Programming (Java)</span>
+                <span class="course-chip">Computer Networks</span>
+                <span class="course-chip">Operating Systems</span>
+                <span class="course-chip">Web Technologies (React &amp; Node.js)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Achievements & Sportsmanship Showcase
+         ========================================================================== -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-title-wrap">
+          <div class="section-pill">
+            <i class="fa-solid fa-trophy"></i> Beyond Code
+          </div>
+          <h2 class="section-title">Achievements &amp; <span class="gradient-text">Activities</span></h2>
+          <p class="section-desc">
+            Combining athletic excellence with academic pursuits to build resilience, teamwork, and high performance.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          
+          <!-- Kabaddi Champion Card -->
+          <div class="achievement-card highlight">
+            <div class="achievement-top">
+              <div class="achievement-icon trophy">
+                <i class="fa-solid fa-trophy"></i>
+              </div>
+              <div>
+                <h3 class="achievement-title">Kabaddi Player &amp; Champion</h3>
+                <div class="achievement-subtitle">Tournament Winner • 3–4 Cups / Championships</div>
+              </div>
+            </div>
+            <p class="achievement-desc">
+              Competitive Kabaddi player having represented teams across multiple regional tournaments, winning 3–4 championship trophies. Kabaddi has honed my capacity for instant tactical decisions, mental grit under pressure, and synchronized team defense.
+            </p>
+            <div class="achievement-tags-row">
+              <span class="tech-tag"><i class="fa-solid fa-shield-heart"></i> Resilience &amp; Grit</span>
+              <span class="tech-tag"><i class="fa-solid fa-handshake"></i> Synchronized Teamwork</span>
+              <span class="tech-tag"><i class="fa-solid fa-bolt"></i> High-Speed Strategy</span>
+            </div>
+          </div>
+
+          <!-- Academic & Technical Activities Card -->
+          <div class="achievement-card">
+            <div class="achievement-top">
+              <div class="achievement-icon academic">
+                <i class="fa-solid fa-award"></i>
+              </div>
+              <div>
+                <h3 class="achievement-title">Academic &amp; Technical Activities</h3>
+                <div class="achievement-subtitle">Workshops, Symposia &amp; Coding Events</div>
+              </div>
+            </div>
+            <p class="achievement-desc">
+              Participated actively in college-level and inter-college academic seminars, technical symposiums, and hands-on coding challenges. Always seeking opportunities to learn new tech stacks and collaborate with passionate peers.
+            </p>
+            <div class="achievement-tags-row">
+              <span class="tech-tag"><i class="fa-solid fa-code-branch"></i> Technical Hackathons</span>
+              <span class="tech-tag"><i class="fa-solid fa-lightbulb"></i> Continuous Learning</span>
+              <span class="tech-tag"><i class="fa-solid fa-chalkboard-user"></i> Tech Symposiums</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Recruiter Contact & Connect Section
+         ========================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-title-wrap">
+          <div class="section-pill">
+            <i class="fa-solid fa-paper-plane"></i> Get In Touch
+          </div>
+          <h2 class="section-title">Let's Connect &amp; <span class="gradient-text">Build</span></h2>
+          <p class="section-desc">
+            Interested in discussing an internship, entry-level engineering role, or technical project? Reach out directly!
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          
+          <!-- Contact Info Card -->
+          <div class="contact-info-card">
+            <div class="contact-info-top">
+              <h3>Contact Information</h3>
+              <p>
+                I am actively interviewing and open to internships and full-time software engineering roles. Feel free to reach out directly via email, phone, or LinkedIn.
+              </p>
+
+              <div class="contact-details-list">
+                <!-- Email Item -->
+                <div class="contact-item">
+                  <div class="contact-item-left">
+                    <div class="contact-item-icon">
+                      <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <div>
+                      <div class="contact-item-label">Email Address</div>
+                      <div class="contact-item-val">senthilharini89@gmail.com</div>
+                    </div>
+                  </div>
+                  <button class="copy-btn" data-copy="senthilharini89@gmail.com" title="Copy email address" aria-label="Copy email">
+                    <i class="fa-regular fa-copy"></i>
+                  </button>
+                </div>
+
+                <!-- Phone Item -->
+                <div class="contact-item">
+                  <div class="contact-item-left">
+                    <div class="contact-item-icon" style="background: rgba(6, 182, 212, 0.15); color: var(--secondary-light);">
+                      <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <div>
+                      <div class="contact-item-label">Phone Number</div>
+                      <div class="contact-item-val">+91 6374798643</div>
+                    </div>
+                  </div>
+                  <button class="copy-btn" data-copy="6374798643" title="Copy phone number" aria-label="Copy phone">
+                    <i class="fa-regular fa-copy"></i>
+                  </button>
+                </div>
+
+                <!-- Location Item -->
+                <div class="contact-item">
+                  <div class="contact-item-left">
+                    <div class="contact-item-icon" style="background: rgba(16, 185, 129, 0.15); color: var(--accent-emerald);">
+                      <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div>
+                      <div class="contact-item-label">Location / College</div>
+                      <div class="contact-item-val">Tamil Nadu, India • Nandha Engineering College</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Socials Item -->
+                <div class="contact-item">
+                  <div class="contact-item-left">
+                    <div class="contact-item-icon" style="background: rgba(245, 158, 11, 0.15); color: var(--accent-amber);">
+                      <i class="fa-brands fa-github"></i>
+                    </div>
+                    <div>
+                      <div class="contact-item-label">GitHub &amp; LinkedIn Handle</div>
+                      <div class="contact-item-val">Harini_Sri_S</div>
+                    </div>
+                  </div>
+                  <a href="https://github.com/Harini_Sri_S" target="_blank" rel="noopener noreferrer" class="copy-btn" title="Open GitHub">
+                    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <button class="btn btn-primary" style="width: 100%;" data-open-modal="resumeModal" id="contactViewResumeBtn">
+                <i class="fa-solid fa-file-pdf"></i> View &amp; Download Official Resume
+              </button>
+            </div>
+          </div>
+
+          <!-- Contact Form Card -->
+          <div class="contact-form-card">
+            <h3 style="font-size: 1.5rem; margin-bottom: 8px; color: #ffffff;">Send a Direct Message</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 24px;">
+              Submit this form to instantly open your email client prefilled with your message.
+            </p>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="senderName" class="form-label">Your Name / Recruiter Name *</label>
+                <input type="text" id="senderName" class="form-input" placeholder="e.g. Sarah Jenkins (Tech Recruiter)" required>
+              </div>
+
+              <div class="form-group">
+                <label for="senderEmail" class="form-label">Your Work Email *</label>
+                <input type="email" id="senderEmail" class="form-input" placeholder="e.g. sarah.jenkins@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="emailSubject" class="form-label">Subject / Position</label>
+                <input type="text" id="emailSubject" class="form-input" placeholder="e.g. Software Engineer Role at TechCorp">
+              </div>
+
+              <div class="form-group">
+                <label for="senderMessage" class="form-label">Message / Details *</label>
+                <textarea id="senderMessage" class="form-textarea" placeholder="Hi Harini, we came across your portfolio and would like to invite you for an interview..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;" id="submitContactFormBtn">
+                <i class="fa-solid fa-paper-plane"></i> Send Message Directly
+              </button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       Site Footer
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo">
+            <span class="logo-badge">&lt;/&gt;</span>
+            <span>Harini<span class="gradient-text">.dev</span></span>
+          </div>
+          <div class="footer-copy">
+            Designed &amp; Developed for Harini Sri S • B.Tech Information Technology (2024–2028)
+          </div>
+        </div>
+
+        <button class="back-to-top-btn" id="backToTopBtn" title="Back to top" aria-label="Scroll back to top">
+          <i class="fa-solid fa-arrow-up"></i>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       Interactive Modal: Emergency Resource Locator Live Demo Simulator
+       ========================================================================== -->
+  <div class="modal-backdrop" id="emergencyModal" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle">
+    <div class="modal-content">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="demoModalTitle">
+            <i class="fa-solid fa-shield-heart" style="color: #ef4444;"></i> 
+            Emergency Resource Locator <span style="font-size: 0.85rem; color: #38bdf8; font-weight: 500;">(Live Simulator)</span>
+          </h3>
+          <p style="font-size: 0.8rem; color: #94a3b8; margin-top: 2px;">
+            Team Leader: Harini Sri S • Built with React &amp; Node.js
+          </p>
+        </div>
+        <button class="modal-close-btn" data-close-modal aria-label="Close modal">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div class="demo-dashboard">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 10px;">
+            <div style="font-size: 0.95rem; font-weight: 700; color: #ffffff;">
+              <i class="fa-solid fa-location-dot" style="color: #06b6d4;"></i> Current Simulated Location: 
+              <span style="color: #38bdf8; font-weight: 500;">Erode / Anna Univ Campus (GPS Active)</span>
+            </div>
+            <div style="display: flex; align-items: center; gap: 6px; font-size: 0.8rem; color: #10b981;">
+              <span class="pulse-dot" style="width: 6px; height: 6px;"></span> Realtime Spatial Query Engine
+            </div>
+          </div>
+
+          <!-- Category Selector Tabs -->
+          <div class="demo-tabs">
+            <button class="demo-tab active" data-demo-type="hospitals">
+              <i class="fa-solid fa-hospital"></i> Hospitals (4 Nearby)
+            </button>
+            <button class="demo-tab" data-demo-type="ambulances">
+              <i class="fa-solid fa-truck-medical"></i> Ambulances (3 Active)
+            </button>
+            <button class="demo-tab" data-demo-type="fire">
+              <i class="fa-solid fa-fire-extinguisher"></i> Fire Stations (2 Units)
+            </button>
+            <button class="demo-tab" data-demo-type="blood">
+              <i class="fa-solid fa-droplet"></i> Blood Banks (2 Ready)
+            </button>
+            <button class="demo-tab" data-demo-type="police">
+              <i class="fa-solid fa-building-shield"></i> Police Stations (2 Stations)
+            </button>
+          </div>
+
+          <!-- Dynamic Results Container -->
+          <div class="demo-results-grid" id="demoResultsContainer">
+            <!-- Injected via JavaScript -->
+          </div>
+        </div>
+
+        <div style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+          <div style="font-size: 0.85rem; color: #94a3b8;">
+            <i class="fa-solid fa-circle-info" style="color: #6366f1;"></i> 
+            Demonstrates rapid spatial filtering and accessible UI designed to save critical minutes.
+          </div>
+          <button class="btn btn-secondary btn-sm" data-close-modal>Close Preview</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       Interactive Modal: PDF Resume Viewer
+       ========================================================================== -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+    <div class="modal-content" style="max-width: 960px;">
+      <div class="modal-header">
+        <div>
+          <h3 class="modal-title" id="resumeModalTitle">
+            <i class="fa-solid fa-file-lines" style="color: #6366f1;"></i> 
+            Harini Sri S – Official Resume
+          </h3>
+          <p style="font-size: 0.8rem; color: #94a3b8; margin-top: 2px;">
+            B.Tech Information Technology • Anna University (CGPA 8.0)
+          </p>
+        </div>
+        <div style="display: flex; align-items: center; gap: 12px;">
+          <a href="assets/Harini_Sri_Resume.pdf" download="Harini_Sri_S_Resume.pdf" class="btn btn-primary btn-sm" id="modalResumeDownloadBtn">
+            <i class="fa-solid fa-download"></i> Download PDF
+          </a>
+          <button class="modal-close-btn" data-close-modal aria-label="Close modal">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body" style="padding: 16px;">
+        <div class="resume-embed-container">
+          <iframe src="assets/Harini_Sri_Resume.pdf" class="resume-iframe" title="Harini Sri S Resume Preview"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
